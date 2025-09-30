@@ -1,0 +1,227 @@
+/* Beautiful Code Editor Styles with Glass Effect */
+.code-editor-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  overflow: hidden;
+  border-radius: 0;
+  min-height: 0;
+  box-shadow: 0 8px 32px var(--glass-shadow);
+  border: 1px solid var(--glass-border);
+  transition: all 0.3s ease;
+}
+
+/* Beautiful Header with Glass Effect */
+.editor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  border-bottom: 1px solid var(--glass-border);
+  min-height: 50px;
+  box-shadow: 0 4px 20px var(--glass-shadow);
+  transition: all 0.3s ease;
+}
+
+.file-tabs {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.file-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1rem;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  border: 1px solid var(--glass-border);
+  border-bottom: none;
+  color: var(--glass-text);
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 8px 8px 0 0;
+  min-height: 40px;
+  position: relative;
+  box-shadow: 0 4px 16px var(--glass-shadow);
+  transition: all 0.3s ease;
+}
+
+.file-tab.active {
+  background: var(--glass-bg);
+  color: var(--glass-text);
+  border-color: var(--color-console);
+  box-shadow: 0 8px 24px var(--glass-shadow);
+}
+
+.file-icon {
+  font-size: 1.1rem;
+  color: var(--color-console);
+}
+
+.file-name {
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  font-weight: 600;
+}
+
+/* Beautiful Run Button with Glass Effect */
+.execute-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  color: var(--glass-text);
+  border: 1px solid var(--glass-border);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  min-height: 40px;
+  box-shadow: 0 4px 16px var(--glass-shadow);
+  text-shadow: 0 1px 2px var(--glass-shadow);
+}
+
+.execute-button:hover:not(:disabled) {
+  background: var(--glass-bg);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px var(--glass-shadow);
+  border-color: var(--color-console);
+}
+
+.execute-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.execute-button.executing {
+  background: var(--glass-bg);
+  border-color: var(--color-warning);
+  box-shadow: 0 4px 16px var(--glass-shadow);
+}
+
+/* Beautiful Spinner */
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top: 2px solid white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Beautiful Editor Wrapper with Glass Effect */
+.editor-wrapper {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  min-height: 0;
+  height: 100%;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  transition: all 0.3s ease;
+}
+
+/* Beautiful Footer with Glass Effect */
+.editor-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 1.5rem;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  border-top: 1px solid var(--glass-border);
+  font-size: 0.8rem;
+  color: var(--glass-text-secondary);
+  min-height: 40px;
+  box-shadow: 0 -4px 20px var(--glass-shadow);
+  transition: all 0.3s ease;
+}
+
+.language-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: var(--color-console);
+}
+
+.shortcut-info {
+  opacity: 0.8;
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  color: var(--glass-text-secondary);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .editor-header {
+    padding: 0.8rem 1.2rem;
+  }
+  
+  .execute-button {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .editor-header {
+    padding: 0.6rem 1rem;
+    min-height: 50px;
+  }
+  
+  .execute-button {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.75rem;
+    min-height: 36px;
+  }
+  
+  .editor-footer {
+    padding: 0.6rem 1rem;
+    font-size: 0.75rem;
+    min-height: 36px;
+  }
+  
+  .file-tab {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+    min-height: 36px;
+  }
+}
+
+@media (max-width: 480px) {
+  .editor-header {
+    padding: 0.5rem 0.8rem;
+    min-height: 60px;
+  }
+  
+  .execute-button {
+    padding: 0.3rem 0.6rem;
+    font-size: 0.7rem;
+    min-height: 32px;
+  }
+  
+  .editor-footer {
+    padding: 0.5rem 0.8rem;
+    font-size: 0.7rem;
+    min-height: 32px;
+  }
+}

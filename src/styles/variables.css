@@ -1,0 +1,155 @@
+/* CSS Variables for colors and other constants */
+:root {
+  /* Light theme (default) */
+  --bg-primary: #fff8e1; /* very light warm yellow */
+  --bg-secondary: #fff3cc; /* slightly warmer secondary */
+  --border-primary: #efe1b3; /* soft yellow border */
+  --text-primary: #222222; /* dark text for contrast */
+  --text-secondary: #4f4f4f;
+  --text-white: #ffffff;
+  
+  /* File type colors */
+  --color-js: #f7df1e;
+  --color-jsx: #61dafb;
+  --color-ts: #3178c6;
+  --color-tsx: #61dafb;
+  
+  /* Output tab colors / accents (golden/yellow) */
+  --color-console: #f4d35e; /* golden accent */
+  --color-preview: #2196F3; /* keep preview blue */
+  --color-device: #FF9800; /* keep device orange */
+  
+  /* Language colors */
+  --color-javascript: #f7df1e;
+  --color-react: #61dafb;
+  --color-react-native: #00d4aa;
+  
+  /* Button colors */
+  --color-primary: #f2c94c; /* primary accent (soft gold) */
+  --color-primary-hover: #e6b93a;
+  --color-success: #f4d35e; /* success uses golden/yellow */
+  --color-warning: #FF9800;
+  --color-error: #f48771;
+  
+  /* Status colors */
+  --color-executing: #d67e00;
+  --color-success-bg: rgba(244, 211, 94, 0.08);
+  --color-success-border: rgba(244, 211, 94, 0.25);
+  
+  /* Transparent colors */
+  --color-transparent: transparent;
+  --color-overlay: rgba(0, 0, 0, 0.5);
+  
+  /* Border colors */
+  --border-light: #efe1b3;
+  --border-dark: #e9dbab;
+  
+  /* Text colors */
+  --text-primary: #222222;
+  --text-secondary: #4f4f4f;
+  --text-muted: #7a7a7a;
+  --text-error: #f48771;
+  --text-success: #f4d35e;
+
+  /* Glass effect variables */
+  --glass-bg: rgba(255, 255, 255, 0.1);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --glass-shadow: rgba(0, 0, 0, 0.1);
+  --glass-backdrop: blur(10px);
+  --glass-text: var(--text-primary);
+  --glass-text-secondary: var(--text-secondary);
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+  /* Dark theme colors */
+  --bg-primary: #1a1a1a; /* very dark background */
+  --bg-secondary: #2d2d2d; /* slightly lighter dark */
+  --border-primary: #404040; /* dark border */
+  --text-primary: #ffffff; /* light text for contrast */
+  --text-secondary: #cccccc;
+  --text-white: #ffffff;
+  
+  /* File type colors (adjusted for dark theme) */
+  --color-js: #f7df1e;
+  --color-jsx: #61dafb;
+  --color-ts: #3178c6;
+  --color-tsx: #61dafb;
+  
+  /* Output tab colors / accents */
+  --color-console: #f4d35e;
+  --color-preview: #2196F3;
+  --color-device: #FF9800;
+  
+  /* Language colors */
+  --color-javascript: #f7df1e;
+  --color-react: #61dafb;
+  --color-react-native: #00d4aa;
+  
+  /* Button colors (adjusted for dark theme) */
+  --color-primary: #f2c94c;
+  --color-primary-hover: #e6b93a;
+  --color-success: #f4d35e;
+  --color-warning: #FF9800;
+  --color-error: #f48771;
+  
+  /* Status colors */
+  --color-executing: #d67e00;
+  --color-success-bg: rgba(244, 211, 94, 0.15);
+  --color-success-border: rgba(244, 211, 94, 0.4);
+  
+  /* Transparent colors */
+  --color-transparent: transparent;
+  --color-overlay: rgba(0, 0, 0, 0.7);
+  
+  /* Border colors */
+  --border-light: #404040;
+  --border-dark: #333333;
+  
+  /* Text colors */
+  --text-primary: #ffffff;
+  --text-secondary: #cccccc;
+  --text-muted: #999999;
+  --text-error: #f48771;
+  --text-success: #f4d35e;
+
+  /* Glass effect variables for dark theme */
+  --glass-bg: rgba(0, 0, 0, 0.2);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-shadow: rgba(0, 0, 0, 0.3);
+  --glass-backdrop: blur(15px);
+  --glass-text: var(--text-primary);
+  --glass-text-secondary: var(--text-secondary);
+}
+
+/* Additional glass effect utilities */
+.glass-effect {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 8px 32px var(--glass-shadow);
+  color: var(--glass-text);
+  transition: all 0.3s ease;
+}
+
+.glass-effect:hover {
+  box-shadow: 0 12px 40px var(--glass-shadow);
+  transform: translateY(-2px);
+}
+
+/* Glass button styles */
+.glass-button {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  border: 1px solid var(--glass-border);
+  color: var(--glass-text);
+  transition: all 0.3s ease;
+}
+
+.glass-button:hover {
+  background: var(--glass-bg);
+  box-shadow: 0 8px 24px var(--glass-shadow);
+  border-color: var(--color-console);
+}

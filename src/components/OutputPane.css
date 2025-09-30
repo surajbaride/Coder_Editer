@@ -1,0 +1,365 @@
+/* Beautiful Output Pane Styles with Glass Effect */
+.output-pane-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  overflow: hidden;
+  border-radius: 0;
+  min-height: 0;
+  box-shadow: 0 8px 32px var(--glass-shadow);
+  border: 1px solid var(--glass-border);
+  transition: all 0.3s ease;
+}
+
+/* Beautiful Header with Glass Effect */
+.output-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  border-bottom: 1px solid var(--glass-border);
+  min-height: 50px;
+  box-shadow: 0 4px 20px var(--glass-shadow);
+  transition: all 0.3s ease;
+}
+
+.output-tabs {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.output-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1rem;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  border: 1px solid var(--glass-border);
+  border-bottom: none;
+  color: var(--glass-text);
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 8px 8px 0 0;
+  min-height: 40px;
+  position: relative;
+  box-shadow: 0 4px 16px var(--glass-shadow);
+  transition: all 0.3s ease;
+}
+
+.output-tab.active {
+  background: var(--glass-bg);
+  color: var(--glass-text);
+  border-color: var(--color-console);
+  box-shadow: 0 8px 24px var(--glass-shadow);
+}
+
+.output-icon {
+  font-size: 1.1rem;
+  color: var(--color-console);
+}
+
+.output-label {
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  font-weight: 600;
+}
+
+/* Beautiful View Tabs with Glass Effect */
+.view-tabs {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.tab-button {
+  padding: 0.5rem 1rem;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  border: 1px solid var(--glass-border);
+  border-radius: 6px;
+  color: var(--glass-text-secondary);
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  min-height: 36px;
+  position: relative;
+  box-shadow: 0 4px 16px var(--glass-shadow);
+}
+
+.tab-button:hover {
+  background: var(--glass-bg);
+  color: var(--glass-text);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px var(--glass-shadow);
+  border-color: var(--color-console);
+}
+
+.tab-button.active {
+  background: var(--glass-bg);
+  border-color: var(--color-console);
+  color: var(--glass-text);
+  box-shadow: 0 8px 24px var(--glass-shadow);
+}
+
+/* Color coding for tab buttons */
+.tab-button[data-tab-type="console"] {
+  border-left: 3px solid var(--color-console);
+}
+
+.tab-button[data-tab-type="preview"] {
+  border-left: 3px solid var(--color-preview);
+}
+
+.tab-button[data-tab-type="device"] {
+  border-left: 3px solid var(--color-device);
+}
+
+/* Beautiful Content Area with Glass Effect */
+.output-content {
+  flex: 1;
+  overflow: hidden;
+  min-height: 0;
+  height: 100%;
+  text-align: left;
+}
+
+.output-tab-content,
+.preview-tab-content {
+  height: 100%;
+  overflow: auto;
+  padding: 0;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+/* Beautiful Success Output with Glass Effect */
+.success-output,
+.error-output {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  border-radius: 0;
+  padding: 0;
+  border-left: none;
+  margin: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.output-result {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.execution-success {
+  color: var(--color-console);
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 1rem 1.5rem;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  border-top: 1px solid var(--glass-border);
+  margin-top: auto;
+  text-align: left;
+  box-shadow: 0 -4px 20px var(--glass-shadow);
+  transition: all 0.3s ease;
+}
+
+.output-content,
+.error-message {
+  color: var(--glass-text);
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  font-size: 1rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+  flex: 1;
+  padding: 1.5rem;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.error-message {
+  color: var(--text-error);
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  border-left: 4px solid var(--text-error);
+  padding: 1.5rem;
+  margin: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px var(--glass-shadow);
+  transition: all 0.3s ease;
+}
+
+/* Beautiful Empty Output with Glass Effect */
+.empty-output {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  height: 100%;
+  text-align: left;
+  color: var(--glass-text-secondary);
+  padding: 2rem;
+  flex: 1;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  transition: all 0.3s ease;
+}
+
+.empty-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  opacity: 0.7;
+}
+
+.empty-output p {
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+  color: var(--glass-text);
+  font-weight: 500;
+}
+
+.empty-hint {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  color: var(--glass-text-secondary);
+  margin-top: 1rem;
+  line-height: 1.5;
+}
+
+/* Beautiful React Preview with Glass Effect */
+.react-preview {
+  height: 100%;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.preview-content h3 {
+  color: var(--color-console);
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.preview-frame {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 8px 32px var(--glass-shadow);
+  border: 1px solid var(--glass-border);
+  transition: all 0.3s ease;
+}
+
+.preview-component {
+  color: var(--glass-text);
+}
+
+.preview-component h1 {
+  color: var(--color-console);
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.preview-component p {
+  color: var(--glass-text-secondary);
+  font-size: 1.1rem;
+}
+
+/* Beautiful React Native Preview with Glass Effect */
+.react-native-preview {
+  height: 100%;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  padding: 1rem;
+  transition: all 0.3s ease;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .output-header {
+    padding: 0.8rem 1.2rem;
+  }
+  
+  .tab-button {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .output-header {
+    padding: 0.6rem 1rem;
+    flex-direction: column;
+    gap: 0.5rem;
+    min-height: 60px;
+  }
+  
+  .tab-button {
+    padding: 0.3rem 0.6rem;
+    font-size: 0.7rem;
+    min-height: 32px;
+  }
+  
+  .output-tab {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+    min-height: 36px;
+  }
+  
+  .output-content,
+  .error-message {
+    padding: 1rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .output-header {
+    padding: 0.5rem 0.8rem;
+    min-height: 70px;
+  }
+  
+  .tab-button {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.65rem;
+    min-height: 28px;
+  }
+  
+  .output-content,
+  .error-message {
+    padding: 0.8rem;
+    font-size: 0.8rem;
+  }
+}
